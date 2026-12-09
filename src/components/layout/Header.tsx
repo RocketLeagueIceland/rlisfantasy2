@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { Menu, X, User, LogOut, Shield, Heart, Calendar, Trophy, History, Home, BarChart3, Users, BookOpen, Star, type LucideIcon } from 'lucide-react';
+import { Menu, X, User, LogOut, Shield, Heart, Calendar, Trophy, History, Home, BarChart3, Users, BookOpen, Star, IdCard, type LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
@@ -22,6 +22,7 @@ const navLinks: { href: string; label: string; icon: LucideIcon }[] = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/scoreboard', label: 'Scoreboard', icon: BarChart3 },
   { href: '/players', label: 'Players', icon: Users },
+  { href: '/cards', label: 'Cards', icon: IdCard },
   { href: '/schedule', label: 'Schedule', icon: Calendar },
   { href: '/predictions', label: 'Predictions', icon: Trophy },
   { href: '/rules', label: 'Rules', icon: BookOpen },
